@@ -12,6 +12,7 @@ log/
 *.md
 !README.md
 !CLAUDE.md
+!INDEX.md
 
 # Cargo
 target/
