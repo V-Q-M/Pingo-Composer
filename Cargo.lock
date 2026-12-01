@@ -266,7 +266,7 @@ dependencies = [
 [[package]]
 name = "pingo-gui"
 version = "0.8.2"
-source = "git+ssh://git@github.com/V-Q-M/PingoCore.git?tag=v0.8.2#6725cede2af40515e08076a6e1ef1eb8324cbc76"
+source = "git+ssh://git@github.com/V-Q-M/PingoCore.git?tag=v0.8.2#b2ab56530539bb16322c5f8d40d7a0a2516f4f6b"
 dependencies = [
  "pingo-mobile",
  "pingo-ui",
@@ -278,7 +278,7 @@ dependencies = [
 [[package]]
 name = "pingo-mobile"
 version = "0.8.2"
-source = "git+ssh://git@github.com/V-Q-M/PingoCore.git?tag=v0.8.2#6725cede2af40515e08076a6e1ef1eb8324cbc76"
+source = "git+ssh://git@github.com/V-Q-M/PingoCore.git?tag=v0.8.2#b2ab56530539bb16322c5f8d40d7a0a2516f4f6b"
 dependencies = [
  "jni",
  "ndk-sys",
@@ -288,7 +288,7 @@ dependencies = [
 [[package]]
 name = "pingo-ui"
 version = "0.8.2"
-source = "git+ssh://git@github.com/V-Q-M/PingoCore.git?tag=v0.8.2#6725cede2af40515e08076a6e1ef1eb8324cbc76"
+source = "git+ssh://git@github.com/V-Q-M/PingoCore.git?tag=v0.8.2#b2ab56530539bb16322c5f8d40d7a0a2516f4f6b"
 dependencies = [
  "serde",
  "unicode-segmentation",
