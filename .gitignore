@@ -11,6 +11,7 @@ log/
 # Markdown files, e.g. notes, CLAUDE.md and INDEX.md
 *.md
 !README.md
+!CLAUDE.md
 
 # Cargo
 target/
